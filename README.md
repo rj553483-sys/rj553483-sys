@@ -2,7 +2,7 @@
 
 **Independent Researcher, Wisconsin, USA** · ORCID: [0009-0009-7084-6523](https://orcid.org/0009-0009-7084-6523) · OSF: [osf.io/rtxy8](https://osf.io/rtxy8/) · GitHub: [rj553483-sys](https://github.com/rj553483-sys)
 
-Independent researcher in Wisconsin, USA, with more than six years of hands-on industrial metal fabrication, multi-bend sheet metal forming, press brake operation, and precision quality-control inspection. Conducts open-source computational modeling across magnetic-confinement fusion engineering (liquid-metal MHD blanket flows, REBCO magnet quench protection, capillary porous systems, and vacuum-vessel disruption mechanics), power-to-gas decarbonization kinetics, computational cosmology, and pan-tissue aging genomics.
+Solo independent researcher in Wisconsin, USA, bridging 15 years of hands-on industrial manufacturing and metal fabrication (CNC machining, precision tool-steel grinding, complex multi-bend press brake forming, and quality-control inspection) with open-source multi-physics modeling across magnetic-confinement fusion engineering (liquid-metal MHD blanket flows, REBCO magnet quench protection, capillary porous systems, and vacuum-vessel disruption mechanics), power-to-gas decarbonization kinetics, computational cosmology, and pan-tissue aging genomics—with an emphasis on reproducible solvers, empirical null results, and active error auditing.
 
 Each repository states its own scope and validity boundary in its README; the models are reduced-order or screening calculations unless a README says otherwise.
 
