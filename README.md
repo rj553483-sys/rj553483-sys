@@ -42,13 +42,13 @@ Open-source computational research spanning fusion-engineering screening models,
 |---|---|---|---|---|---|
 | [powertogas-decarbonization-kinetics](https://github.com/rj553483-sys/powertogas-decarbonization-kinetics) | 3.0.0 | [![CI](https://github.com/rj553483-sys/powertogas-decarbonization-kinetics/actions/workflows/python-test.yml/badge.svg)](https://github.com/rj553483-sys/powertogas-decarbonization-kinetics/actions/workflows/python-test.yml) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610750.svg)](https://doi.org/10.5281/zenodo.25610750) | [10.5281/zenodo.25610749](https://doi.org/10.5281/zenodo.25610749) | Project REGENESIS power-to-gas SOEC decarbonization kinetics |
 
-## Standalone Manuscripts (Zenodo)
+## Standalone Manuscripts & Archival Audits (GitHub + Zenodo)
 
-| Manuscript | Version | Zenodo DOI (this version) | Concept DOI |
-|---|---|---|---|
-| Pan-Tissue Aging Atlas v10.0: Empirical Random-Effects Cross-Tissue Meta-Analysis and Methodological Audit | 10.0 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610752.svg)](https://doi.org/10.5281/zenodo.25610752) | [10.5281/zenodo.25610751](https://doi.org/10.5281/zenodo.25610751) |
-| Principia of Complex-System Containment: A Unified Prescriptive Safety and Governance Architecture for Frontier Scientific Domains | 3.5 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610754.svg)](https://doi.org/10.5281/zenodo.25610754) | [10.5281/zenodo.25610753](https://doi.org/10.5281/zenodo.25610753) |
-| GTHI Revision & Observational Constraints Errata (v2.1) | 2.1 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610758.svg)](https://doi.org/10.5281/zenodo.25610758) | [10.5281/zenodo.25610757](https://doi.org/10.5281/zenodo.25610757) |
+| Repository | Version | Zenodo DOI (this version) | Concept DOI | Focus |
+|---|---|---|---|---|
+| [pan-tissue-aging-atlas](https://github.com/rj553483-sys/pan-tissue-aging-atlas) | 10.0.0 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610752.svg)](https://doi.org/10.5281/zenodo.25610752) | [10.5281/zenodo.25610751](https://doi.org/10.5281/zenodo.25610751) | Empirical DerSimonian–Laird random-effects cross-tissue aging meta-analysis (31 cohorts, 6,694 samples, 22,746 genes) and methodological audit |
+| [principia-complex-system-containment](https://github.com/rj553483-sys/principia-complex-system-containment) | 3.5.0 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610754.svg)](https://doi.org/10.5281/zenodo.25610754) | [10.5281/zenodo.25610753](https://doi.org/10.5281/zenodo.25610753) | Unified prescriptive safety and governance architecture with deterministic PRA, Bayesian + CCF sensitivity, and statutory verification |
+| [gthi-observational-constraints-errata](https://github.com/rj553483-sys/gthi-observational-constraints-errata) | 2.1.0 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610758.svg)](https://doi.org/10.5281/zenodo.25610758) | [10.5281/zenodo.25610757](https://doi.org/10.5281/zenodo.25610757) | Archival observational-constraints audit against SPARC, Blondin et al. (2008), Pantheon+ (1,701 × 1,701 STAT+SYS), and DESI 2024 7-bin BAO |
 
 ## Other Repositories
 
